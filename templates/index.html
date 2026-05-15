@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hệ Thống Phân Loại Đơn Xin Nghỉ Học</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="background-animation"></div>
+
+    <div class="container">
+        <div class="glass-card">
+            <header>
+                <h1>Phân Loại Lý Do Xin Nghỉ Học</h1>
+                <!-- <p>Nhập lý do của bạn để hệ thống AI dự đoán nhóm danh mục tương ứng</p> -->
+            </header>
+
+            <main>
+                <form method="POST" action="/">
+                    <div class="input-group">
+                        <label for="text_input">Lý do xin nghỉ học:</label>
+                        <textarea id="text_input" name="text_input" rows="4"
+                            placeholder="Ví dụ: Em bị sốt cao và đau đầu từ tối qua, xin phép cô cho em nghỉ..."
+                            required>{{ user_input if user_input else '' }}</textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Phân Loại Ngay</button>
+                </form>
+
+                {% if result %}
+                <div class="result-section fade-in">
+                    <div class="result-header">
+                        <h2>Kết Quả Dự Đoán</h2>
+                        <div class="badge badge-{{ result.label | lower | replace(' ', '-') }}">{{ result.label | upper
+                            }}</div>
+                    </div>
+
+                    <div class="comment-box">
+                        <p><strong>Nhận xét:</strong> {{ result.comment }}</p>
+                    </div>
+
+                    <div class="scores-container">
+                        <h3>Chi Tiết Điểm Xác Suất (Log-Probability)</h3>
+                        <ul class="scores-list">
+                            {% for group, score in result.scores.items() %}
+                            <li class="score-item {% if group == result.label %}highlight{% endif %}">
+                                <span class="group-name">{{ group | capitalize }}</span>
+                                <span class="score-value">{{ "%.4f"|format(score) }}</span>
+                            </li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                </div>
+                {% endif %}
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>

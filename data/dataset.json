@@ -1,0 +1,182 @@
+[
+  {
+    "text": "Nay em phải đi khám tổng quát định kỳ ở bệnh viện tuyến tỉnh, xin cô cho em nghỉ buổi sáng.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Em bị đau răng khôn nên chiều nay phải đến phòng khám nha khoa để khám răng, xin phép thầy vắng mặt.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Dạ em có lịch đi khám thai định kỳ theo chỉ định của bác sĩ nên không thể tham gia lớp học hôm nay.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Cả đêm qua em bị đau thắt vùng bụng, sáng nay gia đình đưa đi khám xem có phải viêm ruột thừa không.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Em thấy trong người mệt mỏi khó thở nhiều ngày nay, chiều nay em xin nghỉ đi khám xem tình hình ra sao.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Em bị sốt cao và đau đầu từ tối qua, bác sĩ bảo cần nghỉ ngơi 2 ngày.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Nay em bị viêm họng và ho nhiều, xin phép cô cho em nghỉ buổi học hôm nay.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Sáng nay em đi khám bệnh ở bệnh viện nên không thể tới lớp được.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Em bị đau dạ dày dữ dội từ sáng, hiện không thể di chuyển lên trường được, mong thầy thông cảm cho em nghỉ.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Hôm qua đi mưa nên nay em bị cảm cúm, người rất mệt mỏi và sổ mũi liên tục, xin cô cho em nghỉ một hôm.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Em có lịch nhổ răng khôn vào chiều nay nên xin phép vắng mặt buổi học chiều.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Dạ thưa cô, em bị sốt xuất huyết phải nhập viện theo dõi nên xin phép cô cho em bảo lưu điểm danh tuần này.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Em bị ngộ độc thực phẩm đêm qua, hiện tại vẫn còn buồn nôn và chóng mặt, xin phép thầy cho em nghỉ học sáng nay.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Do tai nạn xe cộ trầy xước nhẹ ở chân nên em gặp khó khăn trong việc đi lại, mong cô cho phép em nghỉ học.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Em bị đau mắt đỏ lây từ bạn cùng phòng, bác sĩ khuyên nên cách ly vài ngày để tránh lây cho lớp.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Nhà em có việc bận đột xuất ở quê nên em xin phép nghỉ học vài hôm.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Gia đình em có đám tang, xin thầy cho em nghỉ học để lo công việc gia đình.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Bố em bị ốm phải nằm viện, em cần nghỉ để vào viện chăm sóc bố.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Cuối tuần này anh trai em kết hôn, gia đình cần người phụ giúp nên em xin phép nghỉ học ngày thứ sáu.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Mẹ em vừa mới sinh em bé, nhà đang neo người nên em xin phép vắng mặt để phụ chăm sóc mẹ.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Nhà em có giỗ ông nội, họ hàng ở quê lên đông nên em xin phép thầy cho em nghỉ buổi sáng nay.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Gia đình em phải chuyển nhà đột xuất do hết hạn hợp đồng trọ, em cần ở lại dọn đồ nên xin vắng.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Hôm nay gia đình em có việc quan trọng cần họp mặt giải quyết, xin phép cô cho em vắng mặt buổi học.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Đưa bà ngoại đi viện tái khám theo lịch hẹn hàng tháng nên em không thể tới lớp được.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Nhà em có người thân từ nước ngoài về chơi trong vài ngày nên em xin phép nghỉ học để đi đón.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Hôm nay em có lịch thi bằng lái xe máy nên không thể tham gia lớp học.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Em bị hỏng xe giữa đường lúc đi học, hiện đang ở tiệm sửa xe nên xin phép đến muộn hoặc nghỉ.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Sáng nay em đi làm giấy tờ tùy thân ở phường nên xin phép nghỉ buổi sáng.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Em bị mất ví trên đường đến trường, hiện đang ở trụ sở công an để trình báo nên xin phép vắng mặt.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Khóa phòng trọ bị hỏng, em bị kẹt trong phòng chờ thợ đến sửa nên không thể đi học được.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Sáng nay khu trọ em bị mất điện mất nước đột ngột, em không kịp chuẩn bị đồ để đi học nên xin phép cô nghỉ.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Do gặp sự cố giao thông trên đường, đường bị kẹt xe cứng nhắc hơn 2 tiếng đồng hồ nên em đành xin phép vắng.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Xe buýt hôm nay bị bỏ tuyến, em đợi mãi không có xe nào nên đành xin phép thầy cho em nghỉ.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Em có lịch phỏng vấn xin việc thực tập sinh tại công ty vào đúng giờ học, kính mong cô tạo điều kiện cho em nghỉ.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Sáng nay em phải lên ngân hàng để xử lý lỗi thẻ ATM và tài khoản học phí, xin phép thầy cho vắng mặt.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Trường có tổ chức hội thảo nghiên cứu khoa học chuyên ngành nên em xin phép nghỉ học môn này để tham gia.",
+    "label": "học tập"
+  },
+  {
+    "text": "Em đang bận hoàn thiện đồ án tốt nghiệp cùng nhóm nên xin phép vắng mặt hôm nay.",
+    "label": "học tập"
+  },
+  {
+    "text": "Em có lịch thi lại môn giải tích vào sáng nay nên xin phép thầy cho em vắng mặt.",
+    "label": "học tập"
+  },
+  {
+    "text": "Hôm nay là hạn chót nộp bài tập lớn môn Cơ sở dữ liệu, em vẫn chưa làm xong nên xin phép nghỉ để chạy deadline.",
+    "label": "học tập"
+  },
+  {
+    "text": "Em có lịch bảo vệ chuyên đề nghiên cứu cấp khoa nên không thể tham dự buổi học của cô được.",
+    "label": "học tập"
+  },
+  {
+    "text": "Đội thi Olympic Tin học của trường có lịch tập trung ôn luyện khẩn cấp, em xin phép vắng môn học này.",
+    "label": "học tập"
+  },
+  {
+    "text": "Sáng nay em phải đi thực địa và thu thập số liệu cho bài tiểu luận môn Sinh thái học, xin thầy cho nghỉ.",
+    "label": "học tập"
+  },
+  {
+    "text": "Em đăng ký tham gia khóa đào tạo kỹ năng mềm ngắn hạn do trung tâm sinh viên tổ chức trùng với lịch học.",
+    "label": "học tập"
+  },
+  {
+    "text": "Em cần lên thư viện mượn sách chuyên khảo để chuẩn bị cho bài kiểm tra giữa kỳ ngày mai, xin phép cô cho nghỉ.",
+    "label": "học tập"
+  },
+  {
+    "text": "Buổi học hôm nay trùng với lịch thi đánh giá năng lực ngoại ngữ đầu ra của trung tâm nên em xin phép nghỉ.",
+    "label": "học tập"
+  }
+]

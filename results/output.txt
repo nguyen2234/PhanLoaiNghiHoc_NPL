@@ -1,0 +1,14 @@
+Văn bản cần phân loại:
+Em bị cảm lạnh và ho khan cả đêm, xin phép cô cho em nghỉ học buổi chiều nay để đi phòng khám.
+
+Kết quả tiền xử lý:
+Tokens: ['em', 'cảm', 'lạnh', 'ho', 'khan', 'cả', 'đêm', 'xin', 'phép', 'cô', 'em', 'nghỉ', 'học', 'buổi', 'chiều', 'phòng', 'khám']
+
+Điểm Log-Probability (càng lớn càng tốt):
+  - Nhóm 'học tập': -72.3866
+  - Nhóm 'gia đình': -70.7364
+  - Nhóm 'cá nhân': -71.2221
+  - Nhóm 'sức khỏe': -66.5580
+
+Nhãn dự đoán cuối cùng: SỨC KHỎE
+Nhận xét: Lý do liên quan đến vấn đề sức khỏe cá nhân (ốm đau, khám bệnh).
