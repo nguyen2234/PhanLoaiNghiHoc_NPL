@@ -20,7 +20,7 @@ def main():
 
     os.makedirs(os.path.dirname(duong_dan_ket_qua), exist_ok=True)
 
-    in_duong_ke("PHẦN 1: KIẾN THỨC LẬP TRÌNH PYTHON CƠ BẢN")
+    in_duong_ke("======")
     
     try:
         with open(duong_dan_du_lieu, 'r', encoding='utf-8') as f:

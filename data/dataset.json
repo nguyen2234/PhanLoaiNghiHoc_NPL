@@ -1,5 +1,9 @@
 [
   {
+    "text": "Do thời tiết xấu nên khu trọ của em bị ngập nước không di chuyển được, xin phép thầy cho em nghỉ buổi hôm nay.",
+    "label": "cá nhân"
+  },
+  {
     "text": "Nay em phải đi khám tổng quát định kỳ ở bệnh viện tuyến tỉnh, xin cô cho em nghỉ buổi sáng.",
     "label": "sức khỏe"
   },
@@ -178,5 +182,274 @@
   {
     "text": "Buổi học hôm nay trùng với lịch thi đánh giá năng lực ngoại ngữ đầu ra của trung tâm nên em xin phép nghỉ.",
     "label": "học tập"
+  }
+  ,
+  {
+    "text": "Sáng nay em bị đau lưng do một tai nạn nhỏ khi tập thể dục, xin phép thầy cho em nghỉ buổi học hôm nay.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Gia đình em cần ra tỉnh giải quyết thủ tục gấp nên em xin phép vắng mặt buổi chiều để về quê.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Em có lịch học thêm bắt buộc trùng giờ học chính thức, kính mong cô cho phép em vắng mặt buổi học này.",
+    "label": "học tập"
+  }
+  ,
+  {
+    "text": "Xe máy em bị hết xăng giữa đường khi đến trường, em phải dắt về sửa nên xin phép vắng mặt buổi sáng.",
+    "label": "cá nhân"
+  }
+  ,
+  {
+    "text": "Dạ thưa thầy, hôm qua em thức khuya làm bài nên nay bị suy nhược cơ thể, xin phép thầy cho em nghỉ ngơi một hôm.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Em bị dị ứng thời tiết nổi mẩn đỏ khắp người, cần đi phòng khám da liễu nên xin phép cô vắng mặt.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Mắt em bị cộm và nhức từ sáng nay, em không thể nhìn màn hình máy tính được lâu nên xin phép thầy cho em nghỉ thực hành.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Thời tiết thay đổi đột ngột làm em bị lên cơn hen suyễn nhẹ, gia đình yêu cầu ở nhà theo dõi nên em xin phép nghỉ.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Sáng nay thức dậy em bị trúng gió, cổ cứng đơ không quay được, mong cô thông cảm cho em nghỉ buổi học này.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Nay là ngày đưa ông nội em ra sân bay về quê, em phải đi cùng gia đình nên xin phép vắng mặt buổi sáng.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Bố mẹ em ở quê mới lên thăm đột xuất, em cần ra bến xe đón nên xin phép thầy cho em vào lớp muộn hoặc nghỉ buổi học này.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Em trai em ở nhà không có người trông do trường mầm non nghỉ đột xuất, em phải ở nhà giữ em nên xin vắng.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Nhà em bị sự cố chập điện cháy nổ nhẹ, em cần ở nhà cùng gia đình đợi thợ điện đến xử lý nên không thể đi học.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Chú ruột em từ miền Nam ra chơi nên gia đình tổ chức liên hoan, xin phép cô cho em vắng mặt chiều nay.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Dạ thưa cô, máy tính laptop của em bị hỏng màn hình sọc ngang, em phải mang đi bảo hành gấp để kịp làm bài tập nên xin phép nghỉ.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Em có lịch làm việc part-time ở cửa hàng thức ăn nhanh bị đổi ca đột xuất không nhờ người thay được, kính mong thầy tạo điều kiện cho em nghỉ hôm nay.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Sáng nay xe máy của em bị thủng lốp trên đường đến trường, tiệm sửa xe lại rất đông nên em xin phép vắng mặt ạ.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Khu trọ của em rớt mạng internet từ đêm qua, em không thể truy cập vào hệ thống trường để lấy tài liệu học nên xin phép nghỉ buổi học online này.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Em bị rơi mất giấy tờ xe và CCCD, sáng nay phải ra công an phường làm thủ tục cớ mất nên xin phép thầy cho em nghỉ.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Chủ nhà trọ yêu cầu toàn bộ sinh viên ở lại để đăng ký lại tạm trú tạm vắng với công an khu vực, xin cô cho em vắng buổi sáng.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Em đang gặp lỗi không thể build được dự án ứng dụng di động nên phải ở lại phòng lab để nhờ hỗ trợ kỹ thuật gấp, xin phép cô cho em nghỉ buổi này.",
+    "label": "học tập"
+  },
+  {
+    "text": "Em có lịch tham gia buổi seminar hướng dẫn sử dụng các công cụ ảo hóa do khoa tổ chức, xin phép thầy cho em vắng mặt.",
+    "label": "học tập"
+  },
+  {
+    "text": "Em đang tập trung chuẩn bị cấu hình hệ thống cho bài kiểm tra thực hành cuối kỳ nên xin phép nghỉ học môn lý thuyết hôm nay.",
+    "label": "học tập"
+  },
+  {
+    "text": "Nhóm em có lịch họp đột xuất để thống nhất số liệu cho bài báo cáo NCKH vào ngày mai, xin cô cho em vắng môn này.",
+    "label": "học tập"
+  },
+  {
+    "text": "Em đăng ký thi thử chứng chỉ tiếng Anh quốc tế tại trường và giờ thi lại trùng với giờ học, kính mong thầy thông cảm.",
+    "label": "học tập"
+  },
+  {
+    "text": "Em được cử đi hỗ trợ công tác tuyển sinh của trường tại trường THPT ở tỉnh khác, nên em xin phép nghỉ học hai ngày.",
+    "label": "học tập"
+  }
+  ,
+  {
+    "text": "Dạ thưa thầy, hôm qua đi đá bóng em bị lật cổ chân, sáng nay sưng to không đi lại được, xin thầy cho em nghỉ học.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Em đang đi trên đường thì bị hoa mắt chóng mặt do tụt huyết áp, phải ngồi nghỉ ở trạm y tế nên xin phép đến muộn hoặc vắng mặt ạ.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Cả đêm qua em bị mất ngủ trắng đêm do đau nửa đầu, sáng nay không thể tỉnh táo để chạy xe lên trường, mong cô thông cảm.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Cuối tuần này em phải về quê dự lễ mừng thọ của ông ngoại, do xe khách chạy sớm nên em xin phép nghỉ buổi sáng thứ sáu.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Dạ, gia đình em có mảnh đất ở quê cần em về ký giấy tờ uỷ quyền dân sự trong sáng nay, xin phép thầy cho em vắng mặt.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Chị gái em bị tai nạn giao thông nhẹ đang ở bệnh viện không có ai chăm sóc, em phải vào viện với chị nên xin phép cô cho nghỉ học.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Gia đình em tổ chức đi thanh minh tảo mộ ở quê vào đúng hôm nay nên em không thể tham gia lớp học được.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Sáng nay trên đường đi học em bị va quẹt xe máy, người không sao nhưng xe bị hỏng nặng phải đưa vào tiệm, xin cô cho em nghỉ.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Chìa khóa xe máy của em bị gãy kẹt trong ổ khóa, em đang loay hoay gọi thợ sửa khóa đến nên không kịp giờ học, xin thầy thông cảm.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Em làm mất thẻ sinh viên và vé gửi xe tháng, sáng nay phải lên phòng công tác sinh viên để làm thủ tục xin cấp lại nên em xin vắng môn này.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Dạ thưa cô, quản lý cửa hàng nơi em làm part-time vừa gọi em lên thay ca khẩn cấp do có bạn nhân viên xin nghỉ đột xuất, em xin phép vắng buổi chiều ạ.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Em bị kẹt trong thang máy của chung cư gần 30 phút, hiện tại ban quản lý mới giải cứu được nên em xin phép đến muộn hoặc xin vắng luôn môn của thầy.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Em và nhóm bạn đang phải chạy nước rút để debug lỗi build ứng dụng trên Android Studio, xin phép thầy cho chúng em nghỉ buổi lý thuyết để hoàn thiện đồ án.",
+    "label": "học tập"
+  },
+  {
+    "text": "Sáng nay em có lịch thi thực hành trên phần mềm Packet Tracer trùng với giờ học của cô, kính mong cô cho em vắng mặt.",
+    "label": "học tập"
+  },
+  {
+    "text": "Thưa thầy, server thực hành của nhóm em bị sập hệ điều hành Ubuntu, em phải ở lại phòng máy để cài lại và khôi phục dữ liệu dự án, xin phép thầy cho em nghỉ học.",
+    "label": "học tập"
+  },
+  {
+    "text": "Em đã đăng ký tham gia kỳ thi cấp chứng chỉ mạng quốc tế vào đúng khung giờ này, mong cô tạo điều kiện cho em bảo lưu điểm danh.",
+    "label": "học tập"
+  },
+  {
+    "text": "Đội dự thi Hackathon của trường yêu cầu tập trung code liên tục tại phòng lab, xin thầy thông cảm cho em vắng buổi hôm nay.",
+    "label": "học tập"
+  },
+  {
+    "text": "Em phải nộp bản cứng khóa luận tốt nghiệp lên văn phòng khoa trước 9h sáng, do phải xếp hàng chờ xin chữ ký nên em xin phép vào lớp trễ hoặc vắng mặt.",
+    "label": "học tập"
+  },
+  {
+    "text": "Em có lịch phỏng vấn với công ty thực tập về vị trí lập trình viên vào lúc 9h sáng nay, kính mong thầy cho em xin phép vắng mặt.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Do đi đường bị CSGT vẫy vào kiểm tra hành chính và xử lý vi phạm, em bị mất khá nhiều thời gian nên không kịp tới trường, xin phép cô cho em nghỉ buổi này.",
+    "label": "cá nhân"
+  }
+  ,
+  {
+    "text": "Dạ thưa thầy, em và bạn Mai đang phải fix gấp lỗi deploy Docker cho dự án thư viện, xin phép thầy cho nhóm em vắng mặt buổi lý thuyết sáng nay.",
+    "label": "học tập"
+  },
+  {
+    "text": "Sáng nay em phải lên thư viện Nguyễn Thúc Hào để mượn giáo trình chuyên ngành, xin cô cho em nghỉ một hôm.",
+    "label": "học tập"
+  },
+  {
+    "text": "Em có ca làm thêm đột xuất tại cửa hàng KFC không thể nhờ người thay được, mong thầy thông cảm cho em vắng mặt buổi chiều.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Dạ em gặp trục trặc với thẻ ngân hàng MB Bank khi thanh toán học phí nên sáng nay phải ra quầy giao dịch xử lý gấp, xin phép cô cho em đến muộn hoặc nghỉ ạ.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Tối qua em thức trắng đêm để chạy deadline đồ án môn học bằng Flutter nên sáng nay bị đau đầu dữ dội không thể đi học được, xin phép thầy cho em nghỉ ngơi.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Đường truyền internet ở khu trọ em bị đứt, em không thể kết nối vào máy ảo VMware để học thực hành trực tuyến được, xin thầy thông cảm.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Hôm nay nhà em có việc gấp phải lên Nghệ An để giải quyết thủ tục giấy tờ, em đi cùng bố mẹ nên xin phép vắng mặt.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Ngồi code máy tính quá lâu nên em bị đau mỏi vai gáy cấp tính, sáng nay em phải đi phòng khám vật lý trị liệu, xin phép cô cho nghỉ.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Em đang trên đường đi học thì xe bị thủng lốp, tiệm sửa xe lại hết săm nên phải chờ nhập đồ về thay, xin thầy cho em vắng buổi hôm nay.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Sáng nay em có lịch bảo vệ bài lab cấu hình mạng Cisco Packet Tracer với giảng viên hướng dẫn nên xin phép nghỉ môn này ạ.",
+    "label": "học tập"
+  },
+  {
+    "text": "Nhóm em có lịch họp gấp để chốt kiến trúc dự án ASP.NET Core chuẩn bị cho đợt review tuần tới, xin phép cô cho em vắng mặt buổi học sáng.",
+    "label": "học tập"
+  },
+  {
+    "text": "Máy tính của em gặp lỗi tràn RAM liên tục không thể chạy được các công cụ lập trình, em đang mang máy qua trung tâm bảo hành để kiểm tra nên xin phép nghỉ.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Nay nhà em có giỗ bà nội, họ hàng tập trung đông đủ nên gia đình cần em ở nhà phụ giúp cỗ bàn, xin thầy thông cảm.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Em bị viêm loét dạ dày tái phát do ăn uống thất thường, bác sĩ yêu cầu nằm viện truyền dịch theo dõi 2 ngày, mong cô cho phép em bảo lưu điểm danh.",
+    "label": "sức khỏe"
+  },
+  {
+    "text": "Em cần ra bến xe đón em gái ở quê mới ra chơi, do xe khách đến trễ nên em không kịp về trường đi học, xin phép thầy cho em nghỉ.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Trang web học tín chỉ của trường bị sập từ hôm qua khiến em không xem được lịch phòng máy thay đổi, nay lên tới nơi thì nhầm cơ sở nên em đành xin phép vắng.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Do quên mang theo thẻ sinh viên và phòng đào tạo đang siết chặt quy định kiểm tra thẻ khi vào cổng, em không được vào trường nên xin phép thầy cho nghỉ.",
+    "label": "cá nhân"
+  },
+  {
+    "text": "Công ty chỗ em thực tập yêu cầu tất cả thực tập sinh tham gia buổi training on-boarding vào đúng sáng nay, kính mong cô tạo điều kiện.",
+    "label": "học tập"
+  },
+  {
+    "text": "Gia đình em mới mua được chiếc xe ô tô cũ nên nay bố gọi em về quê phụ bố tập lái đi đăng kiểm, em xin phép vắng mặt buổi chiều.",
+    "label": "gia đình"
+  },
+  {
+    "text": "Mắt kính cận của em bị gãy gọng sáng nay, em không thể nhìn rõ chữ trên bảng hay màn hình chiếu nên xin phép cô cho nghỉ để đi đo cắt kính mới.",
+    "label": "sức khỏe"
   }
 ]

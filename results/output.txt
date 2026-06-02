@@ -5,10 +5,10 @@ Kết quả tiền xử lý:
 Tokens: ['em', 'cảm', 'lạnh', 'ho', 'khan', 'cả', 'đêm', 'xin', 'phép', 'cô', 'em', 'nghỉ', 'học', 'buổi', 'chiều', 'phòng', 'khám']
 
 Điểm Log-Probability (càng lớn càng tốt):
-  - Nhóm 'học tập': -72.3866
-  - Nhóm 'gia đình': -70.7364
-  - Nhóm 'cá nhân': -71.2221
-  - Nhóm 'sức khỏe': -66.5580
+  - Nhóm 'cá nhân': -79.3000
+  - Nhóm 'gia đình': -81.0867
+  - Nhóm 'sức khỏe': -73.0608
+  - Nhóm 'học tập': -80.5731
 
 Nhãn dự đoán cuối cùng: SỨC KHỎE
 Nhận xét: Lý do liên quan đến vấn đề sức khỏe cá nhân (ốm đau, khám bệnh).

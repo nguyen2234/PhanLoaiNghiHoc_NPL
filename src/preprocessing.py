@@ -1,4 +1,6 @@
 import string
+import os
+import json
 
 def chuyen_chu_thuong(van_ban):
     return van_ban.lower()
@@ -32,10 +34,27 @@ def tai_tu_dung(duong_dan_file):
     except FileNotFoundError:
         return set()
 
-def tien_xu_ly_van_ban(van_ban, tu_dung=None):
+def tai_tu_viet_tat(duong_dan_file=None):
+    if duong_dan_file is None:
+        thu_muc_goc = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        duong_dan_file = os.path.join(thu_muc_goc, 'data', 'abbreviations.json')
+    try:
+        with open(duong_dan_file, 'r', encoding='utf-8') as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+DANH_SACH_VIET_TAT = tai_tu_viet_tat()
+
+def tien_xu_ly_van_ban(van_ban, tu_dung=None, tu_viet_tat=None):
+    if tu_viet_tat is None:
+        tu_viet_tat = DANH_SACH_VIET_TAT
     van_ban = chuyen_chu_thuong(van_ban)
     van_ban = xoa_dau_cau_va_khoang_trang_thua(van_ban)
     cac_tu = tach_tu(van_ban)
+    cac_tu = [tu_viet_tat.get(tu, tu) for tu in cac_tu]
     if tu_dung:
         cac_tu = [tu for tu in cac_tu if tu not in tu_dung]
     return cac_tu
+
+
